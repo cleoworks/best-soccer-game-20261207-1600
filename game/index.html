@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Harbour Lights FC — a 2-minute 5v5 harbour football game: pass, shoot, bend it, and hear the crowd.">
+<title>Harbour Lights FC — 2-minute harbour football</title>
+<style>
+  @font-face {
+    font-family: 'HarbourDisplay';
+    src: url('fonts/display.ttf') format('truetype');
+    font-weight: 700;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'HarbourBody';
+    src: url('fonts/body.ttf') format('truetype');
+    font-weight: 400;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'HarbourBody';
+    src: url('fonts/body-bold.ttf') format('truetype');
+    font-weight: 700;
+    font-display: swap;
+  }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0B1F16;
+    height: 100%;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  canvas {
+    width: min(100vw, calc(100vh * 1280 / 720));
+    height: min(100vh, calc(100vw * 720 / 1280));
+    display: block;
+    outline: none;
+    cursor: crosshair;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
